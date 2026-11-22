@@ -19,14 +19,7 @@ I build web applications using Laravel, React, SQL, and PostgreSQL. I'm interest
 
 
 
-## Currently Learning
 
-* Full-Stack Web Development
-* Backend Architecture
-* DevOps & Docker
-* Python
-* FastAPI
-* Linux
 
 <p align="center">
   <i>Grit, curiosity, and always learning.</i>
