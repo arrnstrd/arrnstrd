@@ -11,10 +11,12 @@ I build web applications using Laravel, React, SQL, and PostgreSQL. I'm interest
 
 
 ## GitHub Stats
-<p align="left">
+<!-- <p align="left">
   <img src="https://YOUR-PROJECT.vercel.app/api?username=arrnstrd&show_icons=true&hide_border=true&rank_icon=github" height="170" />
   <img src="https://YOUR-PROJECT.vercel.app/api/top-langs/?username=arrnstrd&layout=compact&hide_border=true" height="170" />
-</p>
+</p> -->
+
+![My stats](./metrics.svg)
 
 <p align="center">
   <i>Grit, curiosity, and always learning.</i>
